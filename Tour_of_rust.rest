@@ -55,3 +55,5 @@ chapter 2
    * https://tourofrust.com/14_en.html `if, else if, else`. Unlike C, no round bracket is needed for the logic expression. c-like syntax: ! = not, || = or, && = and
 
    * https://tourofrust.com/15_en.html `while` works like in python, an endless loop can be started using `loop` (python: while True). `break` and `continue` works like in python. 
+
+ * https://tourofrust.com/17_en.html for loops: pyhton: `for x in rage(5):` -> rust: `for x in 0..5 {`
