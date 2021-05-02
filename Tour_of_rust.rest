@@ -1,8 +1,9 @@
 Tour of rust is a (multi-lingual) website-tutorial teaching features of the rust programming language. It can be used using only a webbrowser because it provides a rust-sandbox in the browser window.
 
-what i learned (chapter number)
-"""""""""""""""""""""""""""""""
+what i learned
+""""""""""""""
 
+## chapter 1
 
   * https://tourofrust.com/02_en.html:  
 
