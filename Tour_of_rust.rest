@@ -1,6 +1,7 @@
 Tour of rust is a (multi-lingual) website-tutorial teaching features of the rust programming language. It can be used using only a webbrowser because it provides a rust-sandbox in the browser window.
 
-## what i learned (chapter number):
+what i learned (chapter number)
+"""""""""""""""""""""""""""""""
 
 
   * https://tourofrust.com/02_en.html:  
@@ -21,7 +22,7 @@ Tour of rust is a (multi-lingual) website-tutorial teaching features of the rust
 
   * https://tourofrust.com/06_en.html base type conversion:
 
-    * all numbers in a calculation (+,- etc) must have the same type (i32, i128 etc). you can temporarly convert using `as` 
+    all numbers in a calculation (+,- etc) must have the same type (i32, i128 etc). you can temporarly convert using `as` 
         `c = a as i32 + b;`
 
       
