@@ -5,6 +5,6 @@ This wiki serves to document my learning progress of learning the [Rust](https:/
 
 ## recommended reading:
 
- * [Tour of rust](https://tourofrust.com/)
+ * Tour of rust: https://tourofrust.com/  -> 
 
 
