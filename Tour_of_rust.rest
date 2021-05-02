@@ -3,7 +3,8 @@ Tour of rust is a (multi-lingual) website-tutorial teaching features of the rust
 what i learned
 """"""""""""""
 
-## chapter 1:
+chapter 1
+=========
 
   * https://tourofrust.com/02_en.html:  
 
@@ -48,7 +49,9 @@ rust cheat sheet: https://cheats.rs/#basic-types
 
    * https://tourofrust.com/1_en.html:
 
-## chapter 2:
+chapter 2
+#########
+
    * https://tourofrust.com/14_en.html `if, else if, else`. Unlike C, no round bracket is needed for the logic expression. c-like syntax: ! = not, || = or, && = and
 
    * https://tourofrust.com/15_en.html `while` works like in python, an endless loop can be started using `loop` (python: while True). `break` and `continue` works like in python. 
