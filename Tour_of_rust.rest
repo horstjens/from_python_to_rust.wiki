@@ -7,6 +7,8 @@ what i learned (chapter number)
   * https://tourofrust.com/02_en.html:  
 
      * print -> println!
+     * True -> true
+     * False -> false
 
   * https://tourofrust.com/03_en.html
 
@@ -28,10 +30,15 @@ what i learned (chapter number)
 
       
 
-  * https://tourofrust.com/07_en.html:
+  * https://tourofrust.com/07_en.html: constants need type, const keyword. can be inside a function but make most sense to be defined before the main function at the top of code
 
-  * https://tourofrust.com/08_en.html:
+  * https://tourofrust.com/08_en.html: arrays:elements of  tuples as well as elements of arrays can be accessed by using the index. however, unlike in python, tuples must be accessed by using a dot `coordinates.0`, arrays have a trailing square bracket like python: `coordinates[0]`. To print an array use:     
+    `println!("{:?}", array);` to print it flat like python or use  `println!("{:#?}", array);`to let it explode vertically
+    
 
-  * https://tourofrust.com/09_en.html:
 
-  * https://tourofrust.com/10_en.html:
+  * https://tourofrust.com/09_en.html: functions use `fn` instead of `def`
+
+
+  * https://tourofrust.com/10_en.html: functions without return statement return an empty tuple, same as `return()`
+
