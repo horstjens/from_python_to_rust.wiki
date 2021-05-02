@@ -4,10 +4,11 @@ Tour of rust is a (multi-lingual) website-tutorial teaching features of the rust
 
 
   * https://tourofrust.com/02_en.html:  
-   
      * print -> println!
 
   * https://tourofrust.com/03_en.html:
+     * Variables need ''let''. to change a variable like in python using ''x=4'', the variable need also ''mut''
+
 
   * https://tourofrust.com/04_en.html:
 
