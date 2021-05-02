@@ -22,9 +22,8 @@ what i learned (chapter number)
 
   * https://tourofrust.com/06_en.html base type conversion
 
-    type conversion
-    all numbers in a calculation (+,- etc) must have the same type (i32, i128 etc). you can temporarly convert using `as` 
-    `c = a as i32 + b;`
+    type conversion:
+all numbers in a calculation (+,- etc) must have the same type (i32, i128 etc). you can temporarly convert using `as` like in `c = a as i32 + b;`
 
       
 
