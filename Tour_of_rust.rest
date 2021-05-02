@@ -41,4 +41,5 @@ what i learned (chapter number)
 
 
   * https://tourofrust.com/10_en.html: functions without return statement return an empty tuple, same as `return()`
+rust cheat sheet: https://cheats.rs/#basic-types
 
