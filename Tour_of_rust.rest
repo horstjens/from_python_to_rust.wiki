@@ -8,19 +8,19 @@ what i learned (chapter number)
 
      * print -> println!
 
-  * https://tourofrust.com/03_en.html:
+  * https://tourofrust.com/03_en.html
 
      * Variables need `let`. to change a variable like in python using `x=4`, the variable need also `mut`
      * Variables names should be in *snake_case*
 
 
-  * https://tourofrust.com/04_en.html:
+  * https://tourofrust.com/04_en.html
 
-  * https://tourofrust.com/05_en.html:
+  * https://tourofrust.com/05_en.html
 
     * maxium value for an i32 integer is 2.1 billion (and something..)
 
-  * https://tourofrust.com/06_en.html base type conversion:
+  * https://tourofrust.com/06_en.html base type conversion
 
     all numbers in a calculation (+,- etc) must have the same type (i32, i128 etc). you can temporarly convert using `as` 
         `c = a as i32 + b;`
