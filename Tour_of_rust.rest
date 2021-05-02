@@ -3,7 +3,7 @@ Tour of rust is a (multi-lingual) website-tutorial teaching features of the rust
 what i learned
 """"""""""""""
 
-## chapter 1
+## chapter 1:
 
   * https://tourofrust.com/02_en.html:  
 
