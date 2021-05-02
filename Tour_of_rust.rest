@@ -56,4 +56,8 @@ chapter 2
 
    * https://tourofrust.com/15_en.html `while` works like in python, an endless loop can be started using `loop` (python: while True). `break` and `continue` works like in python. 
 
- * https://tourofrust.com/17_en.html for loops: pyhton: `for x in rage(5):` -> rust: `for x in 0..5 {`
+ * https://tourofrust.com/17_en.html for loops: pyhton: `for x in rage(5):` -> rust: `for x in 0..5 {` To include the 5 (like in range(6) use in rust: `0..=5`
+
+https://tourofrust.com/18_en.html:
+    switch-case is called "match"
+  
