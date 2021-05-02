@@ -43,3 +43,9 @@ what i learned (chapter number)
   * https://tourofrust.com/10_en.html: functions without return statement return an empty tuple, same as `return()`
 rust cheat sheet: https://cheats.rs/#basic-types
 
+
+
+   * https://tourofrust.com/1_en.html:
+
+## chapter 2:
+   * https://tourofrust.com/14_en.html `if, else if, else`
